@@ -28,7 +28,7 @@ A small independent pilot on public DNA methylation data from human artery tissu
 ## Results
 
 **Epigenetic age.** In 13 of the 15 donors, the atherosclerotic sample had a higher Horvath DNAm age
-than the healthy sample from the same person. Across all 49 samples, after adjusting for
+than the healthy sample from the same person (median difference 4.1 years, paired Wilcoxon p = 0.001). Across all 49 samples, after adjusting for
 chronological age, atherosclerotic tissue was **5.6 years older** by the Horvath clock
 (95% CI 3.1–8.1, p = 5 × 10⁻⁵). The two groups had similar chronological age (mean 66.8 vs 65.5 years).
 
