@@ -1,0 +1,4 @@
+clock,test,n_donors,median_difference_years,donors_older_in_plaque,p_value
+Horvath (multi-tissue),paired,15,4.099631764306011,13,0.00115966796875
+Hannum (blood),paired,15,4.6529522662599945,13,0.00042724609375
+PhenoAge (blood),paired,15,12.26442250599878,15,6.103515625e-05

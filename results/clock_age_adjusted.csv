@@ -1,0 +1,4 @@
+clock,n,plaque_effect_years_adjusted_for_age,95% CI,p_regression,p_age_acceleration
+Horvath (multi-tissue),49,5.6,3.07 to 8.13,5.255232663462059e-05,0.00010785355179998415
+Hannum (blood),49,21.05,13.26 to 28.83,1.9710643206724034e-06,7.477816018842974e-06
+PhenoAge (blood),49,25.22,17.77 to 32.68,1.7354076764633674e-08,2.5758784590331965e-07
